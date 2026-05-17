@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SkillGap AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<main class="shell">
+
+<section class="workspace">
+
+<aside class="sidebar">
+
+<a class="brand" href="#">
+<span class="brand-mark">S</span>
+<span>SkillGap AI</span>
+</a>
+
+<nav class="nav">
+<a class="active" href="#">Careers</a>
+<a href="#">Income</a>
+<a href="#">Reports</a>
+<a href="#">AI Assistant</a>
+</nav>
+
+<div class="status-panel">
+<p class="eyebrow">AI Career Intelligence</p>
+
+<strong>
+Discover what industry actually wants.
+</strong>
+
+<span id="todayFocus">
+Choose a career path to generate roadmap.
+</span>
+</div>
+
+</aside>
+
+<section class="main-panel">
+
+<div class="topbar">
+
+<div>
+<p class="eyebrow">Global Career Intelligence</p>
+
+<h1>
+Discover real-world career opportunities.
+</h1>
+</div>
+
+<button class="ghost-button" id="resetPlan">
+Reset
+</button>
+
+</div>
+
+<div class="planner-grid">
+
+<form class="planner-card" id="plannerForm">
+
+<label>Career option</label>
+
+<select id="careerName"></select>
+
+<label>Main goal</label>
+
+<textarea id="goal" rows="4">
+Better salary, freelancing, remote jobs and career growth.
+</textarea>
+
+<div class="field-row">
+
+<div>
+<label>Skill level</label>
+
+<select>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+</div>
+
+<div>
+<label>Country focus</label>
+
+<select>
+<option>India</option>
+<option>USA</option>
+<option>Canada</option>
+<option>Germany</option>
+<option>Remote Global</option>
+</select>
+</div>
+
+</div>
+
+<button class="primary-button" type="submit">
+Generate Career Report
+</button>
+
+</form>
+
+<article class="output-card">
+
+<div class="output-header">
+
+<div>
+<p class="eyebrow">Career intelligence report</p>
+
+<h2 id="careerTitle">
+Packaging Designer
+</h2>
+</div>
+
+<span class="time-pill" id="salaryRange">
+INR 3L - 14L
+</span>
+
+</div>
+
+<div class="progress-wrap">
+
+<div class="progress-label">
+<span>Industry demand</span>
+<strong id="demandPercent">91%</strong>
+</div>
+
+<div class="progress-track">
+<span id="progressBar"></span>
+</div>
+
+</div>
+
+<div class="report-grid">
+
+<div class="report-box">
+<h3>Future Scope</h3>
+<p id="futureScope"></p>
+</div>
+
+<div class="report-box">
+<h3>Earning Sources</h3>
+<p id="earningSources"></p>
+</div>
+
+<div class="report-box">
+<h3>Things To Avoid</h3>
+<p id="avoidThings"></p>
+</div>
+
+<div class="report-box">
+<h3>AI Impact</h3>
+<p id="aiImpact"></p>
+</div>
+
+</div>
+
+<div class="timeline" id="timeline"></div>
+
+</article>
+
+</div>
+
+</section>
+
+</section>
+
+</main>
+
+<button class="assistant-toggle" id="assistantToggle">
+AI Assistant
+</button>
+
+<div class="assistant-box" id="assistantBox">
+
+<div class="assistant-header">
+SkillGap AI Assistant
+</div>
+
+<div class="assistant-messages" id="assistantMessages">
+
+<div class="bot-message">
+Hello! Ask me about salary, roadmap, freelancing or remote jobs.
+</div>
+
+</div>
+
+<div class="assistant-input">
+
+<input type="text" id="assistantInput" placeholder="Ask anything..." />
+
+<button id="assistantSend">
+Send
+</button>
+
+</div>
+
+</div>
+
+<script src="careers.js"></script>
+<script src="script.js"></script>
+<script src="assistant.js"></script>
+
+</body>
+</html>
